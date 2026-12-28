@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Xgo Shopping Hub — a directory of the top 50 shopping apps (text names only) plus local Sunshine Coast fresh produce, farm shops and farmers markets. Directory only: no prices, stock or checkout.">
 <meta name="theme-color" content="#0f2a4a">
-<title>Xgo Shopping Hub v100.0 — Top 50 Shopping Apps Directory + Local Sunshine Coast Fresh</title>
+<title>Xgo Shopping Hub v1000.0 — Top 50 Shopping Apps Directory + Local Sunshine Coast Fresh</title>
 <style>
   *{box-sizing:border-box}
   body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f2f5f7;color:#1c2b33}
@@ -111,11 +111,38 @@
     .card,.detail{box-shadow:none} body{background:#fff;color:#000}
   }
 </style>
+
+<style id="xgo-spec-style">
+/* Xgo new specifications 28 Dec 2026: left scrolling icon rail, phone-first, no horizontal overflow */
+*{box-sizing:border-box}
+html,body{overflow-x:hidden;max-width:100%}
+body{padding-left:56px!important}
+img,svg,canvas,video,iframe{max-width:100%}
+input,select,textarea,button{max-width:100%}
+pre,table{max-width:100%}
+pre{overflow-x:auto}
+.xgo-spec-rail{position:fixed;left:0;right:auto;top:0;bottom:0;width:56px;flex-wrap:nowrap;border-top:0;background:#070b12;border-right:1px solid #1e3a2f;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px calc(10px + env(safe-area-inset-bottom));overflow-y:auto;overflow-x:hidden;z-index:35;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.xgo-spec-rail button{width:46px;min-height:52px;flex:0 0 auto;background:#0d1520;color:#cfe8d8;border:1px solid #234632;border-radius:12px;cursor:pointer;font:inherit;font-size:18px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 1px}
+.xgo-spec-rail button small{font-size:8px;letter-spacing:.03em;color:#9fb8aa}
+.xgo-spec-rail button:hover,.xgo-spec-rail button:focus-visible{border-color:#5dff9a;outline:none}
+.xgo-spec-rail button.on{background:#14532d;border-color:#5dff9a;color:#fff}
+.xgo-spec-rail button.on small{color:#d7ffe0}
+body>nav:not(.xgo-spec-rail){left:56px!important}
+.tray{left:56px!important}
+.xgo-spec-limits{margin:10px;padding:10px 12px;background:#0a120d;color:#d7ffe0;border:1px solid #1e3a28;border-radius:12px;font-size:13px;line-height:1.45;max-width:calc(100% - 20px);overflow-wrap:break-word}
+.xgo-spec-limits strong{color:#5dff9a}
+.xgo-spec-limits p{margin:4px 0}
+[id]{scroll-margin-top:12px}
+@media print{.xgo-spec-rail{display:none!important}body{padding-left:0!important}body>nav:not(.xgo-spec-rail){left:0!important}}
+</style>
 </head>
 <body>
+<nav class="xgo-spec-rail" aria-label="Sections"><button type="button" data-target="" data-click="" aria-label="Top" class="on" aria-current="true"><span aria-hidden="true">⌂</span><small>Top</small></button><button type="button" data-target="localCard" data-click="" aria-label="Local"><span aria-hidden="true">◎</span><small>Local</small></button><button type="button" data-target="top10Card" data-click="" aria-label="Top 10"><span aria-hidden="true">★</span><small>Top 10</small></button><button type="button" data-target="searchCard" data-click="" aria-label="Find"><span aria-hidden="true">⌕</span><small>Find</small></button><button type="button" data-target="nationalCard" data-click="" aria-label="All 50"><span aria-hidden="true">☰</span><small>All 50</small></button><button type="button" data-target="xgo-spec-limits" data-click="" aria-label="Help"><span aria-hidden="true">?</span><small>Help</small></button></nav>
+<section class="xgo-spec-limits" id="xgo-spec-limits" aria-label="Version, honest limits and privacy"><p><strong>Xgo Shopping Hub v1000.0</strong> — upgraded to the Xgo new specifications (28 Dec 2026): left scrolling icon rail, phone-first layout.</p><p><strong>Honest demo limits:</strong> Directory/demo only — not a shop, no checkout, prices or live stock here, and not affiliated with the listed apps; check each app/store yourself.</p><p><strong>Local / privacy:</strong> Favourites/compare choices stay in this browser on this device (localStorage); no network calls in this page.</p></section>
+
 <a class="skip-link" href="#main">Skip to directory</a>
 <header>
-  <h1><span class="app-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1.2 12.2a1.5 1.5 0 0 1-1.5 1.3H8.7a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></span>Xgo Shopping Hub<span class="ver-badge">v100.0</span></h1>
+  <h1><span class="app-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1.2 12.2a1.5 1.5 0 0 1-1.5 1.3H8.7a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></span>Xgo Shopping Hub<span class="ver-badge">v1000.0</span></h1>
   <p>All the top shopping apps in one place — search, compare and save your favourites. Plus local Sunshine Coast fresh produce, farm shops and farmers markets. A directory only: tap an entry to learn more, then visit its official site.</p>
   <span class="badge">DIRECTORY DEMO ONLY — Xgo is not affiliated with any listed app</span>
 </header>
@@ -698,5 +725,15 @@
 })();
 </script>
 <footer class="xgo-copyright" style="text-align:center;font-size:12px;opacity:.7;padding:12px;">© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.</footer>
+
+<script id="xgo-spec-rail-js">
+(function(){var rail=document.querySelector('.xgo-spec-rail');if(!rail)return;
+function go(btn){rail.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b===btn);if(b===btn)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+var clickId=btn.getAttribute('data-click');if(clickId){var c=document.getElementById(clickId);if(c)try{c.click()}catch(e){}}
+var target=btn.getAttribute('data-target');
+if(!target){try{window.scrollTo({top:0,behavior:'smooth'})}catch(e){try{window.scrollTo(0,0)}catch(_){}}return}
+var el=document.getElementById(target);if(el){try{el.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){try{el.scrollIntoView()}catch(_){}}}}
+rail.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){go(b)})});})();
+</script>
 </body>
 </html>
